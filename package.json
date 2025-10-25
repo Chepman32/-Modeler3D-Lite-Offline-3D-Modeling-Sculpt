@@ -1,0 +1,54 @@
+{
+  "name": "modeler3d-lite",
+  "version": "1.0.0",
+  "description": "Offline 3D Modeling & Sculpt - Production-ready iOS app",
+  "main": "index.js",
+  "scripts": {
+    "android": "react-native run-android",
+    "ios": "react-native run-ios",
+    "start": "react-native start",
+    "test": "jest",
+    "lint": "eslint . --ext .js,.jsx,.ts,.tsx",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "18.2.0",
+    "react-native": "0.75.4",
+    "@react-navigation/native": "^6.1.18",
+    "@react-navigation/native-stack": "^6.11.0",
+    "@react-navigation/bottom-tabs": "^6.6.1",
+    "react-native-safe-area-context": "^4.11.0",
+    "react-native-screens": "^3.34.0",
+    "react-native-reanimated": "^3.15.4",
+    "react-native-gesture-handler": "^2.19.0",
+    "@shopify/react-native-skia": "^1.5.3",
+    "zustand": "^4.5.5",
+    "@nozbe/watermelondb": "^0.27.1",
+    "react-native-fs": "^2.20.0",
+    "react-native-iap": "^12.15.4",
+    "@react-native-community/netinfo": "^11.4.1",
+    "react-native-vector-icons": "^10.2.0",
+    "gl-matrix": "^3.4.3",
+    "three": "^0.169.0",
+    "@types/three": "^0.169.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.2",
+    "@babel/preset-env": "^7.25.4",
+    "@babel/runtime": "^7.25.6",
+    "@react-native/babel-preset": "0.75.4",
+    "@react-native/eslint-config": "0.75.4",
+    "@react-native/metro-config": "0.75.4",
+    "@react-native/typescript-config": "0.75.4",
+    "@types/react": "^18.2.79",
+    "@types/react-test-renderer": "^18.3.0",
+    "typescript": "^5.6.3",
+    "jest": "^29.7.0",
+    "eslint": "^8.57.1",
+    "prettier": "^3.3.3"
+  },
+  "engines": {
+    "node": ">=18",
+    "npm": ">=9"
+  }
+}
